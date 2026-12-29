@@ -78,6 +78,6 @@ a minute. `c2_gnn.py`, `task_agora.py`, `c3_selfmod.py`, `autonomy.py`, `self_tu
 `guided.py` take a few minutes each. The long run is saved in `runs/long100.jsonl`, and
 `python make_figure.py` rebuilds the figure and the table from it.
 
-I built this together with an AI assistant (Claude), which wrote much of the code.
+I used an AI assistant for help with the code.
 
 Michal Bělohlávek, 2026. MIT licence.
