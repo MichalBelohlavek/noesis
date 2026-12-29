@@ -1,0 +1,9 @@
+noesis -- careful and careless self-tuning
+  TRUE objective = held-out competence (of 8), seeds 300..305
+  acceptance seeds 200..205 (disjoint)
+
+  ungated : start 5.33 -> end 4.38  (Delta -0.96, sd 0.54)  accepts/12 = 6.8
+  gated   : start 5.33 -> end 5.17  (Delta -0.17, sd 0.17)  accepts/12 = 0.5
+
+  expected before running: the careless version accepts more changes and ends lower,
+  the careful one accepts few and does not get worse.

@@ -1,0 +1,11 @@
+noesis -- several learners on a larger set of tasks
+  27 tasks across 4 families; P=6 brains, 4 epochs, 4 acts/brain/epoch; base competence 17/27
+
+  exchange pop-mean / epoch: [18.1, 22.5, 24.0, 25.2]   (final best-brain 26.0)
+  isolated pop-mean / epoch: [18.1, 18.4, 19.5, 20.4]
+  single   lineage  / epoch: [23.5, 25.8, 26.2, 26.8]
+
+  --- result (of 27, mean over 4 runs) ---
+  final: exchange 25.21 | isolated 20.42 | single 26.75
+  exchange vs isolated +4.79  |  exchange vs single -1.54
+  -> one learner did as well or better in this run.

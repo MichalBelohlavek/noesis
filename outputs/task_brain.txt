@@ -1,0 +1,15 @@
+noesis task brain -- does it help to remember?
+
+  stream of 12 tasks; solved (persistent) 12/12
+
+  decompositions (new pieces) per task:
+    persistent library: [0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0]   total 4
+    no library (fresh): [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]   total 11
+
+  learning: first-half decompositions 2  ->  second-half 2  (no drop)
+
+  final library: 4 skills ['k0=msq(msucc(xs))', 'k1=msq(tail(xs))', 'k2=msq(mdbl(xs))', 'k3=mdbl(msucc(xs))']
+  reuse counts: {'k0': 5, 'k1': 2, 'k2': 2, 'k3': 2}
+  used at least twice: 4/4 skills in the library.
+
+  in this stream: with a library 11 -> 4 decompositions (64% less).

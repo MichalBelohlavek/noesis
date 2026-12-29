@@ -1,0 +1,6 @@
+  W2 matched-work solve rate, 19-task stream from scratch (no decompose):
+    cap  2,000: learned  3/19   uniform  2/19   size-order 13/19
+    cap 10,000: learned  8/19   uniform  5/19   size-order 17/19
+    cap 50,000: learned 17/19   uniform 11/19   size-order 18/19
+  reading: learned-vs-uniform isolates what the SELF-HISTORY contributes;
+  uniform-vs-size isolates the cost-ordered machinery itself.

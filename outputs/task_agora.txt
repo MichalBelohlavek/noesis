@@ -1,0 +1,26 @@
+noesis -- cheap attempt or expensive one? four ways to choose
+
+  stream 19 tasks, decompose budget 7, reflex tenure prune (age 4) in ALL arms
+
+  budget  60,000: auction 10.00  sweep 10.25  fixed  5.75  random  8.38   (of 19; 8 orderings, 19s)
+                realized work: auction 91,196  sweep 81,744  fixed 86,740  random 94,074
+                auction-fixed  paired: +4.25 (sd 1.04, t +11.6 on 7 dof, wins 8/8)
+                auction-sweep  paired: -0.25 (sd 1.58, t -0.4 on 7 dof, wins 2/8)
+                auction-random paired: +1.62 (sd 2.77, t +1.7 on 7 dof, wins 6/8)
+                per-order: A[10, 10, 11, 9, 10, 9, 11, 10] S[10, 10, 15, 8, 10, 8, 11, 10] F[5, 5, 8, 6, 5, 6, 6, 5] R[7, 8, 6, 9, 14, 8, 9, 6]
+  budget 150,000: auction 11.88  sweep 13.25  fixed  8.62  random 10.75   (of 19; 8 orderings, 45s)
+                realized work: auction 196,082  sweep 213,762  fixed 191,167  random 231,752
+                auction-fixed  paired: +3.25 (sd 2.60, t +3.5 on 7 dof, wins 6/8)
+                auction-sweep  paired: -1.38 (sd 1.60, t -2.4 on 7 dof, wins 1/8)
+                auction-random paired: +1.12 (sd 3.44, t +0.9 on 7 dof, wins 5/8)
+                per-order: A[11, 11, 12, 10, 11, 17, 12, 11] S[12, 11, 16, 12, 12, 16, 15, 12] F[7, 10, 12, 10, 7, 10, 7, 6] R[8, 11, 7, 11, 17, 14, 10, 8]
+  budget 400,000: auction 15.50  sweep 15.00  fixed 15.00  random 12.50   (of 19; 4 orderings, 38s)
+                realized work: auction 465,680  sweep 518,420  fixed 432,688  random 557,431
+                auction-fixed  paired: +0.50 (sd 1.73, t +0.6 on 3 dof, wins 2/4)
+                auction-sweep  paired: +0.50 (sd 1.73, t +0.6 on 3 dof, wins 1/4)
+                auction-random paired: +3.00 (sd 3.56, t +1.7 on 3 dof, wins 3/4)
+                per-order: A[13, 14, 18, 17] S[14, 14, 18, 14] F[11, 15, 19, 15] R[13, 13, 10, 14]
+
+  sample auction action trace (budget 60k, order 0, E=execute D=decompose, +=solved): E+ E+ E- E- E- E- E- E+ E- E- E+ E- E+ E+ E- E- E- E- E- D- D+ E- E- E- E- E- E- E- E- E- E- E- E- D+ E- E- E- E- E- E- E- E- E+ E- E- D+ E- E- E- E- E- E- E- E- E- D-
+  reading: E-before-D ordering is partly the cost prior (the SWEEP control has it
+  scripted); what the bids ADD beyond sweep is per-task failure discounting.

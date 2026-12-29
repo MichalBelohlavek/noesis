@@ -1,0 +1,35 @@
+noesis -- pair-fold (second accumulator), 2x2 ablation: structure x op-set
+
+  arm single+base : search space 490 bodies<=size 7  (0.1s)
+  arm single+ext  : search space 1916 bodies<=size 7  (0.5s)
+  arm pair+base   : search space 236 mains<=size 5 x 37 aux-chains<=size 3 x 5 outs  (1.0s)
+  arm pair+ext    : search space 675 mains<=size 5 x 50 aux-chains<=size 3 x 5 outs  (1.1s)
+
+  task                     single+base    single+ext     pair+base      pair+ext
+  sum minus length             S 40/40       S 40/40       S 40/40       S 40/40
+  max of list                        .       S 40/40             .       S 40/40
+  alternating sum                    .             .       S 40/40       S 40/40
+  index-weighted sum                 .             .       S 40/40       S 40/40
+  sum of prefix sums                 .             .       S 40/40       S 40/40
+  sum times length                   .             .       S 40/40       S 40/40
+  sum of running max                 .             .             .       S 40/40
+  count of records                   .             .             .       S 40/40
+
+  solved: single+base 1/8  single+ext 2/8  pair+base 5/8  pair+ext 8/8
+  invariant single+base <= single+ext: OK
+  invariant pair+base <= pair+ext: OK
+  invariant single+base <= pair+base: OK
+  invariant single+ext <= pair+ext: OK
+
+  programs found by the full arm (pair+ext), interpreter-verified on the spec:
+    sum minus length       fold2(a <- (a+(e-1)), a0=0;  b <- b, b0=0;  out=a)   [held-out 40/40]
+    max of list            fold2(a <- max(a,e), a0=0;  b <- b, b0=0;  out=a)   [held-out 40/40]
+    alternating sum        fold2(a <- (a+(e*b)), a0=0;  b <- (0-b), b0=1;  out=a)   [held-out 40/40]
+    index-weighted sum     fold2(a <- (a+(e*b)), a0=0;  b <- (b+1), b0=1;  out=a)   [held-out 40/40]
+    sum of prefix sums     fold2(a <- (a+b), a0=0;  b <- (b+e), b0=0;  out=(a+b))   [held-out 40/40]
+    sum times length       fold2(a <- (a+1), a0=0;  b <- (b+e), b0=0;  out=(a*b))   [held-out 40/40]
+    sum of running max     fold2(a <- (a+b), a0=0;  b <- max(b,e), b0=0;  out=(a+b))   [held-out 40/40]
+    count of records       fold2(a <- (a+gt(e,b)), a0=0;  b <- max(b,e), b0=0;  out=a)   [held-out 40/40]
+
+  reading: pair+base unlocks what needs a SECOND ACCUMULATOR; +ext unlocks what
+  needs comparison (max/gt). Attribution is per-task, same suite everywhere.

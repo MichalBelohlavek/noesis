@@ -1,0 +1,22 @@
+noesis Phase 0 -- verified propositional Hilbert kernel
+  axiom A1 = (P -> (Q -> P))
+  axiom A2 = ((P -> (Q -> R)) -> ((P -> Q) -> (P -> R)))
+  rule     = modus ponens
+
+bootstrapping a machine-checked library from 2 axioms + MP:
+  round 0: library =   16 theorems, terms = 30
+  round 1: library =  169 theorems, terms = 236
+  round 2: library =  200 theorems, terms = 283
+  round 3: library =  200 theorems, terms = 283
+
+  growth over rounds: [16, 169, 200, 200]
+
+  DERIVED  p -> p   (5-line proof, kernel-checked = True):
+     0. (p -> (q -> p))                              [A1]
+     1. (p -> ((q -> p) -> p))                       [A1]
+     2. ((p -> ((q -> p) -> p)) -> ((p -> (q -> p)) -> (p -> p))) [A2]
+     3. ((p -> (q -> p)) -> (p -> p))                [MP(1,2)]
+     4. (p -> p)                                     [MP(0,3)]
+
+  library: 200 theorems  (148 axiom-instances, 52 derived via MP)
+  MDL meter: raw=2484 bits, generative=1168 bits, compression=+0.53  (shorter is tidier)

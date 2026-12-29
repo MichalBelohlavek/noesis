@@ -1,0 +1,16 @@
+noesis -- skill tenure at scale: does 'keep only what earns its place' pay?
+
+  stream: 19 tasks (families + one-offs), decompose budget 7, tenure age 4
+
+  arm keep-all : solved 19/19  work      583,821 candidates  final library  7 skills  (23.3s)
+  arm gated    : solved 19/19  work      237,396 candidates  final library  3 skills  (12.7s)
+  arm none     : solved 13/19  work       59,085 candidates  final library  0 skills  (1.8s)
+
+  library-size curve (per task):
+    keep-all: [0, 1, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 5, 5, 6, 7, 7, 7]
+    gated:    [0, 1, 2, 2, 2, 3, 2, 2, 3, 2, 3, 3, 2, 3, 2, 3, 4, 3, 3]
+
+  gated library: ['g0=(e*(e*e))', 'g6=(e+(e*g0))', 'g7=(e+(e+e))']
+  reuse counts (gated): {'g0': 8, 'g6': 0, 'g7': 0}
+
+  in this stream: dropping unused pieces solves as many tasks with 59% less search work and a 7->3 piece library.

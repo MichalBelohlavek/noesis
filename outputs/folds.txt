@@ -1,0 +1,16 @@
+noesis -- searching for the body of a loop
+
+  synthesised 490 distinct fold-bodies up to size 7
+
+  'sum             ' SOLVED  =  fold(body = a -> (a+e),  init = 0)  [verified]
+  'length          ' SOLVED  =  fold(body = a -> (a+1),  init = 0)  [verified]
+  'product         ' SOLVED  =  fold(body = a -> (a*e),  init = 1)  [verified]
+  'sum of squares  ' SOLVED  =  fold(body = a -> (a+(e*e)),  init = 0)  [verified]
+  'sum of cubes    ' SOLVED  =  fold(body = a -> (a+(e*(e*e))),  init = 0)  [verified]
+  'sum of doubles  ' SOLVED  =  fold(body = a -> (a+(e+e)),  init = 0)  [verified]
+  'sum of x^2 + x  ' SOLVED  =  fold(body = a -> (a+(e+(e*e))),  init = 0)  [verified]
+  'sum of x^2 - 1  ' SOLVED  =  fold(body = a -> (a-(1-(e*e))),  init = 0)  [verified]
+
+  solved 8/8 list tasks, each as one loop.
+  The search is given example lists and their answers, and nothing else about the task.
+  Each loop it found was run on those examples to check it.

@@ -1,0 +1,12 @@
+noesis -- picking its own practice problems
+  held-out competence = # of ['x^2', 'x^3', 'x^4', 'x^5', 'x^6', 'x^7', 'x^8', 'x^9'] solvable within budget 5
+  base competence (empty library): 2/8
+
+  lp     finals: [5, 8, 5, 8, 2, 5, 5, 5, 8, 8, 5, 7]  mean=5.92
+  random finals: [5, 2, 2, 2, 8, 5, 2, 2, 5, 5, 5, 4]  mean=3.92
+  paired diff (lp - random): [0, 6, 3, 6, -6, 0, 3, 3, 3, 3, 0, 3]
+
+  --- result (paired, 12 seeds) ---
+  mean paired advantage = +2.00 tasks  (sd 3.08, se 0.89, ~z 2.2)
+  lp wins 8/12, ties 3  (base competence 2/8)
+  -> picking shared goals scored higher in this run, with a lot of noise between seeds.

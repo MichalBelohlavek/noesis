@@ -1,0 +1,23 @@
+noesis task-agent -- I write specs; it evaluates / plans / executes / replicates
+
+TASK 'sum of squares':  SOLVED as sum(msq(xs))
+   library now: []
+
+TASK 'sum of (x+1) squared':  SOLVED as sum(k0)
+   plan: target needs skill msq(msucc(xs)) (size 3) -> spawning sub-solver
+     acquired skill k0 = msq(msucc(xs))
+   library now: ['k0=msq(msucc(xs))']
+
+TASK 'max of (x+1) squared':  SOLVED as max0(k0)
+   library now: ['k0=msq(msucc(xs))']
+
+TASK 'sum of (x+1) to the 4':  SOLVED as sum(msq(k0))
+   library now: ['k0=msq(msucc(xs))']
+
+TASK 'sum of squares of tail':  SOLVED as sum(k1)
+   plan: target needs skill msq(tail(xs)) (size 3) -> spawning sub-solver
+     acquired skill k1 = msq(tail(xs))
+   library now: ['k0=msq(msucc(xs))', 'k1=msq(tail(xs))']
+
+final skill library (2 learned skills): ['k0=msq(msucc(xs))', 'k1=msq(tail(xs))']
+note: later tasks reused earlier skills -> fewer splits.

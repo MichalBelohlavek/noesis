@@ -1,0 +1,11 @@
+noesis -- a graph network picks which piece to name
+  collecting self-supervised trajectories (future-generativity labels)...
+  trained GNN value head on 560 graph snapshots (final MSE 0.475)
+
+  held-out competence (of 8), paired over 12 seeds:
+    GNN    : [5, 8, 5, 5, 5, 5, 2, 5, 8, 8, 8, 8]  mean 6.00
+    greedy : [5, 8, 5, 8, 2, 5, 5, 5, 8, 8, 5, 7]  mean 5.92
+    random : [5, 5, 5, 5, 5, 8, 8, 5, 8, 8, 8, 8]  mean 6.50
+
+  GNN - greedy paired: mean +0.08 (se 0.51, ~z +0.2), GNN wins 3/12
+  a difference within about two standard errors is no difference here

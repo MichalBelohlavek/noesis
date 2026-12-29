@@ -1,0 +1,12 @@
+noesis -- several learners that trade named pieces
+  P=4 brains, 4 epochs, 6 activations/brain/epoch, hard substrate (16 tasks)
+
+  exchange  population MEAN competence / epoch: [11.2, 14.2, 15.1, 15.8]  (final max 16.0)
+  isolated  population MEAN competence / epoch: [11.2, 11.8, 12.9, 13.2]  (final max 14.5)
+  single    lineage    competence / epoch: [14, 16, 16, 16]
+
+  --- result (of 16, mean over 4 runs) ---
+  final: exchange mean 15.75  |  isolated mean 13.19  |  single 16.00
+  sharing against not sharing +2.56, -0.25 against one learner with the same total steps.
+  (shared pieces are checked by running them,
+   so a wrong piece cannot spread.)

@@ -1,0 +1,8 @@
+noesis -- tuning its own bid weights
+  reference: hand-set default w=(1,1,1) -> 13.67/16;  suboptimal start w=[1.0, 0.2, 0.2] -> 11.67
+
+  ungated : start 11.67 -> end 11.44  (Delta -0.22, sd 0.31)  accepts/6 = 4.7   policies [[1.43, 0.28, 0.27], [2.34, 0.19, 0.34], [1.77, 0.26, 0.0]]
+  gated   : start 11.67 -> end 13.67  (Delta +2.00, sd 0.00)  accepts/6 = 1.0   policies [[1.08, 0.6, 0.0], [1.52, 0.78, 0.23], [1.06, 0.53, 0.0]]
+
+  expected before running: the careful version climbs towards the default weights,
+  the careless one does not climb reliably.

@@ -1,0 +1,13 @@
+noesis -- CLOSED LOOP: self-proposed goals, 24-task held-out benchmark
+
+  arm full     : held-out competence curve (mean/5 seeds) ['6.0', '8.4', '11.4', '11.8', '12.0', '12.2', '12.2', '12.2', '12.2', '12.4', '12.4']  (50s)
+                seed0 detail: 36 proposed, 16 solved, 8 minted, 0 recalls, 0 consolidations, lib 8
+  arm random   : held-out competence curve (mean/5 seeds) ['6.0', '8.0', '8.0', '9.8', '9.8', '10.2', '10.2', '10.2', '10.2', '10.2', '10.2']  (70s)
+                seed0 detail: 45 proposed, 39 solved, 6 minted, 2 recalls, 0 consolidations, lib 5
+  arm no-tenure: held-out competence curve (mean/5 seeds) ['6.0', '8.6', '11.4', '11.8', '12.0', '12.2', '12.2', '12.2', '12.2', '12.2', '12.2']  (43s)
+                seed0 detail: 36 proposed, 16 solved, 8 minted, 0 recalls, 0 consolidations, lib 8
+  arm no-consol: held-out competence curve (mean/5 seeds) ['6.0', '9.6', '11.4', '11.8', '12.2', '12.2', '12.2', '12.2', '12.2', '12.4', '12.4']  (55s)
+                seed0 detail: 36 proposed, 16 solved, 8 minted, 0 recalls, 0 consolidations, lib 8
+  full - random    final paired: +2.20 (sd 4.60, t +1.1 on 4 dof, wins 3/5)
+  full - no-tenure final paired: +0.20 (sd 0.45, t +1.0 on 4 dof, wins 1/5)
+  full - no-consol final paired: +0.00 (sd 0.71, t +0.0 on 4 dof, wins 1/5)

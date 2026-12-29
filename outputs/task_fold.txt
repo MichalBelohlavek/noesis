@@ -1,0 +1,12 @@
+noesis -- splitting a loop body that is too big
+
+TASK 'sum of x^2    ': SOLVED = fold((a+(e*e)), 0)   (0 skills learned)
+TASK 'sum of x^3    ': SOLVED = fold((a+g0), 0)   (1 skill learned)
+     plan: body too big -> learn fragment g0 = (e*(e*e))
+TASK 'sum of x^4    ': SOLVED = fold((a+(e*g0)), 0)   (0 skills learned)
+TASK 'sum of x^2 + x': SOLVED = fold((a+g1), 0)   (1 skill learned)
+     plan: body too big -> learn fragment g1 = (e+(e*e))
+TASK 'sum of x^6    ': SOLVED = fold((a+(g0*g0)), 0)   (0 skills learned)
+
+  library of learned body-fragments: ['g0=(e*(e*e))', 'g1=(e+(e*e))']
+  total skills learned across the stream: 2 (reused on later tasks -> 2 decomposition steps for 5 general tasks). Every solution interpreter-verified.

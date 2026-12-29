@@ -1,0 +1,17 @@
+inc_engine self-test: config-cached banks == fresh enumeration; cache economics
+
+  budget 5 mint   g0: bank == fresh EXACT; BUILT; probe work 1,053; z^3 solved
+  budget 5 mint   g1: bank == fresh EXACT; BUILT; probe work 1,892; z^3 solved
+  budget 5 prune  g1: bank == fresh EXACT; cache hit; probe work 222; z^3 not solved
+  budget 5 recall g1: bank == fresh EXACT; cache hit; probe work 422; z^3 not solved
+  budget 5 mint   g2: bank == fresh EXACT; BUILT; probe work 3,067; z^3 solved
+
+  budget 7 mint   g0: bank == fresh EXACT; BUILT; probe work 10,065; z^3 solved
+  budget 7 mint   g1: bank == fresh EXACT; BUILT; probe work 22,811; z^3 solved
+  budget 7 prune  g1: bank == fresh EXACT; cache hit; probe work 1,678; z^3 not solved
+  budget 7 recall g1: bank == fresh EXACT; cache hit; probe work 3,930; z^3 not solved
+  budget 7 mint   g2: bank == fresh EXACT; BUILT; probe work 44,734; z^3 solved
+
+  stream solve-agreement vs naive enumerator: 19/19
+
+  self-test PASSED

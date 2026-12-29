@@ -1,0 +1,12 @@
+noesis -- bidding for the next step, on formulas
+  held-out competence (of 8), 15 activations/lifetime, paired 12 seeds
+
+  auction : competence [5, 5, 5, 8, 4, 5, 8, 5, 5, 8, 8, 6]  mean 6.00  (corpus MDL mean 117.8)
+  fixed   : competence [5, 8, 5, 8, 2, 5, 5, 5, 8, 8, 5, 4]  mean 5.67  (corpus MDL mean 117.0)
+  random  : competence [5, 5, 5, 8, 5, 5, 5, 2, 5, 5, 8, 2]  mean 5.00  (corpus MDL mean 134.5)
+
+  --- paired comparison ---
+  auction - fixed : mean +0.33  (z +0.6, auction wins 4/12)
+  auction - random: mean +1.00  (z +2.1, auction wins 4/12)
+  expected before running: auction above fixed and above random.
+  If auction is close to random, the bids are not doing much.

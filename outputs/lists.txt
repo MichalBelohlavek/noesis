@@ -1,0 +1,11 @@
+noesis -- bidding for the next step, on list programs
+  16 tasks, base budget 3, base competence (empty lib) = 10/16
+  18 activations/lifetime, paired 12 seeds
+
+  auction : [12, 16, 12, 12, 12, 10, 14, 14, 14, 12, 14, 12]  mean 12.83
+  fixed   : [10, 14, 12, 12, 10, 10, 12, 14, 14, 10, 12, 12]  mean 11.83
+  random  : [12, 14, 12, 12, 10, 10, 12, 12, 12, 10, 10, 10]  mean 11.33
+
+  --- paired comparison ---
+  auction - fixed : mean +1.00  (z +3.5, auction wins 6/12)
+  auction - random: mean +1.50  (z +4.4, auction wins 8/12)
